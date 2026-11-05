@@ -60,3 +60,9 @@ Si deseas profundizar tus conocimientos en la gestión avanzada de servidores y 
 Apliacion de comandos
 Profundidad en la explicacion 
 ejemplos mas desarrollados
+## Recomendaciones de seguridad
+## Recomendaciones Básicas
+
+* **Evite pérdidas de datos:** Use la bandera de confirmación (`-i`) o simulación (`--dry-run`) antes de ejecutar comandos destructivos de eliminación o modificación.
+* **Use el autocompletado:** Presione la tecla **Tab** para rellenar rutas o nombres de archivos automáticamente y recurra al historial (**flecha arriba**) para reutilizar comandos válidos.
+* **Consulte la ayuda integrada:** Use el comando `man` o añada `--help` antes de ejecutar cualquier herramienta cuya sintaxis o modificadores no recuerde con total certeza.
